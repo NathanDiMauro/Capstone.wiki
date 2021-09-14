@@ -1,4 +1,3 @@
-# Blog 
 Welcome to the my ITS Capstone blog!
 
 <ul>
