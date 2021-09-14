@@ -1,0 +1,1 @@
+Blog 2 coming October 15, 2021.
