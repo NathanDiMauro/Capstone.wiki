@@ -5,5 +5,5 @@ Welcome to the my ITS Capstone blog!
    <li><a href="https://github.com/NathanDiMauro/Capstone/wiki/Blog-2">Blog 2</a></li>
    <li><a href="https://github.com/NathanDiMauro/Capstone/wiki/Blog-3">Blog 3</a></li>
 </ul>
-<img src="https://static.wikia.nocookie.net/google/images/1/19/Google_Maps_Icon.png/revision/latest?cb=20201022161440" alt="Google Maps" width="200">
-<img src="https://upload.wikimedia.org/wikipedia/en/b/b5/Champlain_College_seal.png" alt="CHhamplain College" width="200">
+<img src="https://static.wikia.nocookie.net/google/images/1/19/Google_Maps_Icon.png/revision/latest?cb=20201022161440" alt="Google Maps" width="100">
+<img src="https://upload.wikimedia.org/wikipedia/en/b/b5/Champlain_College_seal.png" alt="CHhamplain College" width="100">
