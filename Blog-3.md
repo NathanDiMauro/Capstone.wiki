@@ -1,0 +1,1 @@
+Blog 3 coming November 5, 2021
