@@ -1,7 +1,7 @@
 <a href="https://github.com/NathanDiMauro/Capstone/wiki/Blog-2"><- Previous
 
 Nate DiMauro 								                     10/28/21
-Goal Shifts and Progress Checks
+### <div align="center">Goal Shifts and Progress Checks</div>
 
 A lot has happened in the last twenty days since my last blog post. The amount of work being done on this project seems to increase exponentially every month. My goals for the project have also shifted slightly since writing my last blog post. During the research phase of the project I began looking into routing algorithms for the blind vs algorithms for sighted individuals. This became a major area of thought when I began to write about the health constraints of our project. I began thinking about how our project could be difficult to use for individuals with disabilities. Since then I have read more about this as well as creating routes for individuals with other disabilities. I now believe that accessibility should be a core goal of our project. I have started to brainstorm some different routing techniques using what I learned from my research. For individuals who are wheelchair bound, for instance, our algorithm should prioritize elevators and ramps and avoid stairs and sharp inclines. Accessibility is an important part of all modern day software and my capstone project should be no different. 
 
