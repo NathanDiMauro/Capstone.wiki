@@ -1,6 +1,10 @@
 <a href="https://github.com/NathanDiMauro/Capstone/wiki/Blog-5"><- Previous
 
-### <div align="center"></div>
+### <div align="center">New Semester</div>
+I am back at it again with another semester at Champlain College. As this is my final semester at this fine institution, it also is my final semester to finish my capstone project. The final design document and the actual project itself needs to be finished in a mere 12 weeks of me writing this blog post. The design document has been placed on the back burner for now as the majority of what we have left to write needs to be done after the project is finished. Our team has decided to take on the scrum methodology for our development cycle. We have decided to do one week sprints with weekly meetings to go over what we’ve done and what we will do the following week. These meetings will be part of our regularly scheduled meeting time. We have developed a task board and will be assigning tasks for ourselves to do weekly. The hope is that having these scrum meetings will keep us motivated knowing we have to show the other person what we have accomplished that week. 
+
+I will begin this semester working on implementing the google maps API into our project. We will be using this for our outdoor routing section which routes students from building to building around Champlain. I will be working on this part of the project during my software methodologies course, which I am also taking at Champlain this semester. This course is focusing on the methodologie of prototyping in the first few weeks and seemed like the perfect place to start working on a new aspect of our project. That is the rough outline on what I plan to accomplish this semester. It’s a lot of work and not a lot of time to do it, but I’m confident in my and my partner's ability to finish the project. 
+
 
 
 <div align="right"><a href="https://github.com/NathanDiMauro"><i>Nate DiMauro</i></a> 1/28/22</div>
