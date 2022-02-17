@@ -12,5 +12,5 @@ Welcome to the my ITS Capstone blog!
   <li><a href="https://github.com/NathanDiMauro/Capstone/wiki/Blog-9">Blog 9</a></li>
   <li><a href="https://github.com/NathanDiMauro/Capstone/wiki/Blog-10">Blog 10</a></li>
 </ul>
-<img src="https://1000logos.net/wp-content/uploads/2021/05/Google-Maps-logo.png" alt="Google Maps" width="100">
+<img src="https://i.pinimg.com/originals/0f/61/ba/0f61ba72e0e12ba59d30a50295964871.png" alt="Google Maps" width="100">
 <img src="https://upload.wikimedia.org/wikipedia/en/b/b5/Champlain_College_seal.png" alt="CHhamplain College" width="100">
