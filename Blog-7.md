@@ -1,6 +1,16 @@
 <a href="https://github.com/NathanDiMauro/Capstone/wiki/Blog-6"><- Previous
 
-### <div align="center"></div>
+### <div align="center">Google Maps React</div>
+
+For the last two weeks I have been working on the outdoor routing portion of our project. For this portion of the project I have decided to use the google maps API. The google maps API is extremely well documented to the point where it can almost be cumbersome to read through five pages of technical specifications just to find the answer to one question. Due to this minor annoyance, I now feel incredibly comfortable with reading through extensive developer documentation. 
+
+My first major hurdle came in the first week of this development sprint. I decided to use a library to help me accomplish creating and rendering a google map. The library I decided to use was google-maps-react. I began learning how to use this library by following an online tutorial, but quickly became frustrated when it seemed nothing I was following was working. After a couple of days of complete confusion, I finally realized that the tutorial I was following used the react-google-maps library and not the google-maps-react library. I had never run into an issue like this before in my development career and didn’t even think to check this. I now know in the future to always make sure I am using the correct library. 
+
+After that complete debacle, I decided to re-evaluate which library I would use. It seemed that most of the tutorials I saw online used the react-google-maps one. This seemed to be the official google library. Upon further investigation into this library, I discovered that it had not been updated in over four years. I also found through cloning the repos of many online tutorials, that most of them would error out. This ruled out the idea of using this library. Next I looked into react-google-map (no s). This library seemed to be the most recent, with some active development occurring six months ago. Upon investigating the features of this library, I found it did not have much of the functionality that I desired. This led me back to using the google-maps-react library that I started with. With its functionality of markers, infowindows, and polylines, it allowed me to accomplish what I had planned. 
+With all that figured out and one week down the drain, I began virtually back where I started at rendering a google map. I ended up just using the document provided by the google-maps-react library creators to load and display a map centered around Champlain college. Next I created markers on the map of each of the academic buildings we would be covering in this project. From here I added functionality to the app that after two markers are clicked a line will be drawn on the screen between the two of them. This was enough of a prototype for me to present to my peers, so I decided to spend a little bit of time creating a custom google maps style to make the app look a bit better.
+
+During the few weeks I will first finish the outdoor routing of the app by making an api call to the google directions API. Then I will begin working on integrating both the outdoor and indoor routing sections of the app. This will use location data to display where the user is on the map and place the popup of the interior building once the user is close enough. Fingers crossed this goes well!
+
 
 
 <div align="right"><a href="https://github.com/NathanDiMauro"><i>Nate DiMauro</i></a> 2/17/22</div>
