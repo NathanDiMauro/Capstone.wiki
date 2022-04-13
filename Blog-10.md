@@ -1,6 +1,11 @@
 <a href="https://github.com/NathanDiMauro/Capstone/wiki/Blog-9"><- Previous
 
-### <div align="center"></div>
+### <div align="center">Crawling Over the Finish</div>
+
+The project is very close to being finished. The last hurdle we have is to make it mobily optimized so we can begin our human testing trial. For our testing trial we plan on gathering a group of UVM students and bringing them to champlain’s campus. UVM students make for a good example user as they are not familiar with Champlain’s campus and therefore will being learning about it for the first time on our app. After this we must begin work on the final chapters of our capstone paper. These chapters will be on the results of our testing and our over all project. 
+
+Overall I think I will just be glad to finally be done with the project. All the optimizam I had for the project has just been destroyed by countless barriers. This project was not useless by any means, however. It has by far been my best learning experience in my programming career. I have learned that I should spend much more time analyzing and evaluating a project from the beginning. I should have taken a closer look at the Champlain floor plan data we were given and realized earlier that it is going to be difficult to use that data in any programmatic way. I learned a lot too about time management and the way I like to work on programming assignments. I should have considered other events in my life when I created my tentative schedule for deadlines. Some deadline goals were much easier to meet then others and I think that was a real failure on my part. I have worked on a few other large scale projects for other courses this year where I have managed them much better. I have been able to much more evenly spread out the work during a spring and not create one sprint all full of difficult work. I still have a lot to improve on in terms of project management, but at least I know where to start now. 
 
 
-<div align="right"><a href="https://github.com/NathanDiMauro"><i>Nate DiMauro</i></a> 1/28/22</div>
+
+<div align="right"><a href="https://github.com/NathanDiMauro"><i>Nate DiMauro</i></a> 4/13/22</div>
